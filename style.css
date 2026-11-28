@@ -137,11 +137,12 @@ th {
 /* ── 첫 화면(body.home) — 시안 `소리내어읽기/docs/시안/첫화면_시안_20261128.png` 을 옮긴 것(2026-11-29).
    여러 앱의 대문이라 주조색은 한 앱의 아이콘 색이 아니라 DESIGN.md 의 파랑을 쓴다. 앱별 페이지에는 안 걸린다. */
 .home { --primary: #3182F6; --primary-container: #e8f3ff; --row: #f7f8fa; }
-.home .eyebrow { color: var(--on-surface-variant); font-size: 14px; margin: 0 0 6px; }
 .home h1 { font-size: 34px; line-height: 44px; margin: 0 0 12px; text-wrap: balance; }
-.home h1 span { color: var(--primary); }
 .home .lead { margin-bottom: 8px; }
-.home h2 { margin: 36px 0 14px; }
+.home h2 { margin: 36px 0 4px; }
+.home h2 + .app-row { margin-top: 14px; }
+/* 줄기마다 그 줄기의 한 줄 — 파란 글씨로 */
+.line-lead { color: var(--primary); font-weight: 600; margin: 0 0 14px; }
 
 .app-row {
   position: relative;
@@ -179,7 +180,6 @@ th {
 }
 .get:hover { text-decoration: none; opacity: 0.9; }
 
-.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 /* .mini 는 아래 「같이 만든 다른 앱」 묶음에 있다(앱별 페이지와 함께 쓴다) */
 
 .trust {
@@ -200,8 +200,7 @@ th {
   .home h1 { font-size: 28px; line-height: 38px; }
   .app-row { gap: 12px; padding: 14px; }
   .app-row img { width: 56px; height: 56px; }
-  .pair { grid-template-columns: 1fr; }
-  .get { padding: 6px 12px; font-size: 14px; }
+    .get { padding: 6px 12px; font-size: 14px; }
   .app-row { gap: 10px; padding: 12px; }
   .app-row img { width: 48px; height: 48px; }
   .app-name { font-size: 17px; margin-bottom: 4px; }
@@ -227,7 +226,6 @@ th {
 .store-button:hover { text-decoration: none; opacity: 0.9; }
 
 /* ── 앱별 소개 페이지 맨 아래 「같이 만든 다른 앱」(2026-11-29). 첫 화면의 작은 카드(.mini)와 같은 꼴 */
-.others-lead { color: var(--on-surface-variant); margin: -4px 0 14px; }
 .others { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .others-all { margin: 14px 0 0; font-size: 14px; }
 .mini { display: flex; align-items: center; gap: 12px; min-width: 0; background: var(--row, #f7f8fa); border-radius: 16px; padding: 14px; color: inherit; }
