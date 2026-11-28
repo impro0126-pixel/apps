@@ -135,7 +135,9 @@ th {
 }
 
 .app-card {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 14px;
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: 16px;
@@ -143,6 +145,14 @@ th {
   color: inherit;
 }
 .app-card:hover { border-color: var(--primary); text-decoration: none; }
+/* 앱 아이콘 — 아이폰 홈 화면처럼 둥근 네모 */
+.app-card img {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  flex: none;
+  border: 1px solid var(--border);
+}
 .app-card strong { display: block; font-size: 16px; margin-bottom: 4px; }
 .app-card span { color: var(--on-surface-variant); font-size: 14px; }
 
