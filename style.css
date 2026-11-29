@@ -249,3 +249,8 @@ footer {
   main { padding: 24px 16px; border-radius: 14px; }
   h1 { font-size: 24px; line-height: 32px; }
 }
+
+/* 앱 페이지의 장면 사진 (2026-11-29 지하철 내릴게요) */
+.scene { margin: 28px 0 8px; }
+.scene img { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto; border-radius: 16px; }
+.scene figcaption { max-width: 420px; margin: 10px auto 0; font-size: 13px; line-height: 1.5; color: var(--on-surface-variant); text-align: center; }
